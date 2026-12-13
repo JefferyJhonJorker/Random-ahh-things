@@ -1,0 +1,10 @@
+﻿{
+  "root": "fiyonesihaludite",
+  "updated": "2026-12-13T01:42:58",
+  "buckets": [
+    { "name": "misc", "count": 58 },
+    { "name": "data", "count": 99 },
+    { "name": "site", "count": 70 },
+    { "name": "archive", "count": 54 }
+  ]
+}

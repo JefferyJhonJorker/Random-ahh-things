@@ -1,0 +1,16 @@
+﻿{
+  "export": "vafielmisian-35fe",
+  "rows": [
+  {"id":"73c735e6","key":"volumielvoka","value":91895,"ok":true},
+  {"id":"0e0326cd","key":"toelneka","value":69001,"ok":true},
+  {"id":"a1fffc1c","key":"tolopo","value":1062,"ok":false},
+  {"id":"ff0f0940","key":"sifiyolu","value":46763,"ok":false},
+  {"id":"7a39ef35","key":"todimi","value":42109,"ok":false},
+  {"id":"da0f3fb6","key":"fitece","value":26196,"ok":false},
+  {"id":"f4883ac4","key":"rovamamavopo","value":18021,"ok":false},
+  {"id":"4831864b","key":"tenevapo","value":94618,"ok":false},
+  {"id":"df8e8c06","key":"elhadi","value":1572,"ok":true},
+  {"id":"380f0adc","key":"raquzu","value":69766,"ok":true}
+  ]
+}
+
